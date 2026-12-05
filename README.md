@@ -68,3 +68,11 @@ This section has moved here: [https://facebook.github.io/create-react-app/docs/d
 ### `npm run build` fails to minify
 
 This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+
+
+## Tutorial
+
+Penjelasan lengkap cara membuat project ini (Bahasa Indonesia):
+
+- [Cara Membuat Deteksi Wajah dengan face-api.js di React.js](https://leravio.com/blog/cara-membuat-deteksi-wajah-dengan-face-api-js-di-react-js/)
+- [Membuat Camera Tracking di Browser dengan Face-API.js](https://leravio.com/blog/membuat-camera-tracking-di-browser-dengan-face-api-js/)
